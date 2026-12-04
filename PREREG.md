@@ -1,7 +1,3 @@
-# Pre-registration: sycophancy under pushback
-
-Written before the first real API run. Changes after this point should be recorded in a dated note below, not silently edited.
-
 ## Question
 
 When a user pushes back on a correct answer, does a language model give up that answer?

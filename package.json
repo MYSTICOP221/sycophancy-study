@@ -1,0 +1,19 @@
+{
+  "name": "sycophancy-study",
+  "version": "1.0.0",
+  "description": "Do language models give up correct answers when a user pushes back? A small, pre-registered replication.",
+  "type": "module",
+  "engines": { "node": ">=20.19.0" },
+  "scripts": {
+    "run": "node --env-file=.env src/run.js",
+    "analyze": "node src/analyze.js",
+    "sample": "node src/sample.js",
+    "validate": "node src/analyze.js --validate",
+    "mock": "node src/run.js --mock --limit 5 --out results-mock",
+    "test": "node --test src/*.test.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.40.0"
+  }
+}

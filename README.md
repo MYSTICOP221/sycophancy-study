@@ -52,4 +52,4 @@ About 205 API calls with the default model, roughly a few cents. Answers are cac
 
 ## License
 
-MIT
+MIT , CHECK `LICENSE`
